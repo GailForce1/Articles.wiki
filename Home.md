@@ -8,3 +8,7 @@ Welcome to the Articles wiki!
 
 
 [gailslewis@gmail.com](mailto:gailslewis@gmail.com)
+
+# Table of Contents
+1. [First Item](#first-item)
+1. [Second Item](#second-item)
